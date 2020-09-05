@@ -1,0 +1,248 @@
+# Dev notes
+
+Started Product Search Ranker.
+- note 18: iterative improvement
+- note 24: iterative improvement
+- note 96: iterative improvement
+- note 144: iterative improvement
+- note 252: iterative improvement
+- note 255: iterative improvement
+- note 258: iterative improvement
+- note 282: iterative improvement
+- note 285: iterative improvement
+- note 474: iterative improvement
+- note 501: iterative improvement
+- note 507: iterative improvement
+- note 504: iterative improvement
+- note 555: iterative improvement
+- note 591: iterative improvement
+- note 681: iterative improvement
+- note 753: iterative improvement
+- note 813: iterative improvement
+- note 927: iterative improvement
+- note 984: iterative improvement
+- note 999: iterative improvement
+- note 1056: iterative improvement
+- note 1293: iterative improvement
+- note 1329: iterative improvement
+- note 1332: iterative improvement
+- note 1389: iterative improvement
+- note 1404: iterative improvement
+- note 1416: iterative improvement
+- note 1455: iterative improvement
+- note 1461: iterative improvement
+- note 1473: iterative improvement
+- note 1476: iterative improvement
+- note 1503: iterative improvement
+- note 1611: iterative improvement
+- note 1632: iterative improvement
+- note 1659: iterative improvement
+- note 1686: iterative improvement
+- note 1776: iterative improvement
+- note 1803: iterative improvement
+- note 1812: iterative improvement
+- note 1815: iterative improvement
+- note 1851: iterative improvement
+- note 1890: iterative improvement
+- note 1959: iterative improvement
+- note 1962: iterative improvement
+- note 2046: iterative improvement
+- note 2136: iterative improvement
+- note 2196: iterative improvement
+- note 2223: iterative improvement
+- note 2292: iterative improvement
+- note 2352: iterative improvement
+- note 2361: iterative improvement
+- note 2373: iterative improvement
+- note 2394: iterative improvement
+- note 2397: iterative improvement
+- note 2457: iterative improvement
+- note 2478: iterative improvement
+- note 2481: iterative improvement
+- note 2520: iterative improvement
+- note 2559: iterative improvement
+- note 2625: iterative improvement
+- note 2640: iterative improvement
+- note 2664: iterative improvement
+- note 2766: iterative improvement
+- note 3048: iterative improvement
+- note 3093: iterative improvement
+- note 3126: iterative improvement
+- note 3171: iterative improvement
+- note 3186: iterative improvement
+- note 3261: iterative improvement
+- note 3318: iterative improvement
+- note 3321: iterative improvement
+- note 3336: iterative improvement
+- note 3390: iterative improvement
+- note 3429: iterative improvement
+- note 3483: iterative improvement
+- note 3552: iterative improvement
+- note 3561: iterative improvement
+- note 3600: iterative improvement
+- note 3654: iterative improvement
+- note 3663: iterative improvement
+- note 3666: iterative improvement
+- note 3672: iterative improvement
+- note 3756: iterative improvement
+- note 3813: iterative improvement
+- note 3855: iterative improvement
+- note 3894: iterative improvement
+- note 3960: iterative improvement
+- note 3996: iterative improvement
+- note 4008: iterative improvement
+- note 4038: iterative improvement
+- note 4110: iterative improvement
+- note 4128: iterative improvement
+- note 4230: iterative improvement
+- note 4305: iterative improvement
+- note 4326: iterative improvement
+- note 4353: iterative improvement
+- note 4470: iterative improvement
+- entry 6
+- entry 18
+- entry 102
+- entry 234
+- entry 486
+- entry 519
+- entry 573
+- entry 594
+- entry 897
+- entry 951
+- entry 1053
+- entry 1158
+- entry 1263
+- entry 1269
+- entry 1503
+- entry 1581
+- entry 1677
+- entry 1707
+- entry 1953
+- entry 2016
+- entry 2094
+- entry 2322
+- entry 2736
+- entry 2856
+- entry 2871
+- entry 2946
+- entry 2964
+- entry 3057
+- entry 3102
+- entry 3162
+- entry 3207
+- entry 3441
+- entry 3441
+- entry 3642
+- entry 3792
+- entry 4047
+- entry 4158
+- entry 4191
+- entry 4311
+- entry 4428
+- entry 4542
+- entry 4551
+- entry 4680
+- entry 4686
+- entry 4704
+- entry 4842
+- entry 4935
+- entry 5334
+- entry 6162
+- entry 6255
+- entry 6480
+- entry 6540
+- entry 6708
+- entry 6720
+- entry 6906
+- entry 6942
+- entry 6951
+- entry 6978
+- entry 7053
+- entry 7278
+- entry 7284
+- entry 7497
+- entry 7707
+- entry 7731
+- entry 7779
+- entry 8166
+- entry 8208
+- entry 8325
+- entry 8376
+- entry 8589
+- entry 8643
+- entry 8691
+- entry 8955
+- entry 9009
+- entry 9027
+- entry 9156
+- entry 9291
+- entry 9294
+- entry 9318
+- entry 9555
+- entry 9669
+- entry 9750
+- entry 9903
+- entry 9984
+- entry 10443
+- entry 10518
+- entry 10899
+- entry 10950
+- entry 11034
+- entry 11142
+- entry 11571
+- entry 11610
+- entry 11970
+- entry 11994
+- entry 12063
+- entry 12417
+- entry 12456
+- entry 12687
+- entry 12699
+- entry 12843
+- entry 13008
+- entry 13077
+- entry 13119
+- entry 13158
+- entry 13242
+- entry 13413
+- entry 13773
+- entry 13890
+- entry 13908
+- entry 14094
+- entry 14277
+- entry 14412
+- entry 14466
+- entry 14478
+- entry 14484
+- entry 14586
+- entry 15174
+- entry 15219
+- entry 15420
+- entry 15438
+- entry 15612
+- entry 15720
+- entry 15852
+- entry 15957
+- entry 16071
+- entry 16113
+- entry 16158
+- entry 16440
+- entry 16599
+- entry 16611
+- entry 16674
+- entry 16938
+- entry 17103
+- entry 17166
+- entry 17190
+- entry 17322
+- entry 17691
+- entry 17754
+- entry 18072
+- entry 18102
+- entry 18201
+- entry 18279
+- entry 18276
+- entry 18402
+- entry 18435
+- entry 18513
+- entry 18597
