@@ -248,3 +248,5 @@ Started Product Search Ranker.
 - entry 18597
 
 - progress 5
+
+- progress 8
