@@ -670,3 +670,5 @@ Started Product Search Ranker.
 - progress 579
 
 - progress 580
+
+- progress 583
